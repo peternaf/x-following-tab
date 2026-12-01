@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Default to Following</string>
+    <string name="app_name">X - Default to Following</string>
     <string name="service_description">Selects the Following tab when the X app opens. Only acts in the X app and has no internet permission.</string>
 </resources>

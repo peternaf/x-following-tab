@@ -31,8 +31,8 @@ The APK is created at `android/app/build/outputs/apk/debug/app-debug.apk`.
 ### Install
 
 1. Copy the APK to your phone and install it. It has no app screen.
-2. In Android's accessibility settings, turn on **Default to Following**.
-3. If Android blocks it, open Settings → Apps → Default to Following → ⋮ → **Allow restricted settings**, then try again. Menu names vary by phone.
+2. In Android's accessibility settings, turn on **X - Default to Following**.
+3. If Android blocks it, open Settings → Apps → X - Default to Following → ⋮ → **Allow restricted settings**, then try again. Menu names vary by phone.
 
 ### How it works
 
