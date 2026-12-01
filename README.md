@@ -16,7 +16,7 @@ Opens **Following** instead of **For you** on X. You can still switch to "For yo
 
 ## Android app
 
-Experimental: not yet tested on a phone. Requires Android 7+ and the X app in English. For another language, change the labels in [`FollowingTabService.kt`](android/app/src/main/kotlin/io/github/peternaf/xfollowingtab/FollowingTabService.kt).
+Experimental. Requires Android 7+ and the X app in English. For another language, change the labels in [`FollowingTabService.kt`](android/app/src/main/kotlin/io/github/peternaf/xfollowingtab/FollowingTabService.kt).
 
 ### Build
 
